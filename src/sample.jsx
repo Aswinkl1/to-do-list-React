@@ -15,6 +15,7 @@ export default function () {
     updated.splice(i, 1);
     setArr(updated);
   }
+  console.log("dfdkfhdjhfhj");
   return (
     <>
       <h1>{arr.toString()}</h1>
